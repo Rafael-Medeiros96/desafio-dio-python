@@ -57,6 +57,24 @@ Neste desafio realizamos a criação de 2 executáveis em python chamados de key
 
 <img width="505" height="59" alt="image" src="https://github.com/user-attachments/assets/ea237e13-cb85-4406-afbb-0ceaf1272d6a" />
 
+<img width="547" height="127" alt="image" src="https://github.com/user-attachments/assets/bdd75156-6b6e-4173-a806-b6c30cb474c9" />
+
+<img width="445" height="127" alt="image" src="https://github.com/user-attachments/assets/4a599237-37e0-4a23-916f-ce9d8d5cbf17" />
+
+<img width="284" height="128" alt="image" src="https://github.com/user-attachments/assets/f54c88d7-15b8-4930-bcee-8d4bce149609" />
+
+
+2 - Agora no keylogger_email.py iremos executar para os dados de digitação coletados pelo keylogger, seja enviado através do email:
+
+<img width="516" height="25" alt="image" src="https://github.com/user-attachments/assets/77cff9fe-0efb-4968-a4c4-b9ebe0810778" />
+
+<img width="387" height="85" alt="image" src="https://github.com/user-attachments/assets/39b237a7-2a18-42da-a333-34eadab250a0" />
+
+
+
+
+
+
 
 
 
