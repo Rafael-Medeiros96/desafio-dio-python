@@ -47,6 +47,22 @@ Agora os arquivos foram descriptografados, através da key gerada pela primeira 
 
 Keylogger em Python
 
+Neste desafio realizamos a criação de 2 executáveis em python chamados de keylogger.py(Onde convetermos para pyw para rodar em segundo plano em maquina Windows) e o keylogger_email.py:
+
+<img width="297" height="70" alt="image" src="https://github.com/user-attachments/assets/9df181f2-0e8d-452a-8af0-acc7a3460b93" />
+
+1 - No keylogger.py, logo após preparar o código, convertermos para pyw e quando executamos o mesmo, quando digitamos algo em nossa maquina, podendo ser em navegador, editor de texto, gera um log do que foi digitado pelo usuário:
+
+<img width="463" height="38" alt="image" src="https://github.com/user-attachments/assets/ad6bbe84-c7f4-42b2-a6cd-0c925e81d161" />
+
+<img width="505" height="59" alt="image" src="https://github.com/user-attachments/assets/ea237e13-cb85-4406-afbb-0ceaf1272d6a" />
+
+<img width="466" height="87" alt="image" src="https://github.com/user-attachments/assets/1ddcd7a0-6c77-4e81-82c7-2613e7ec4eb4" />
+
+
+
+
+
 
 
 
