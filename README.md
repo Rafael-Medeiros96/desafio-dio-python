@@ -70,19 +70,21 @@ Neste desafio realizamos a criação de 2 executáveis em python chamados de key
 
 <img width="387" height="85" alt="image" src="https://github.com/user-attachments/assets/39b237a7-2a18-42da-a333-34eadab250a0" />
 
+<img width="964" height="244" alt="image" src="https://github.com/user-attachments/assets/1ffbbc38-c62e-49fd-9d95-8dfe1b79675a" />
+
+<img width="566" height="255" alt="image" src="https://github.com/user-attachments/assets/e5b3c08d-4020-4dcc-8a23-560932ede8ae" />
 
 
 
+Reflexão sobre Defesa
+Durante o desenvolvimento deste projeto, ficou claro que o mesmo conhecimento usado para automatizar captura de teclado e criptografia também pode ser usado de forma maliciosa. Por isso, algumas medidas de defesa são essenciais:
 
+Antivírus: soluções modernas detectam comportamentos suspeitos, como hooks de teclado e conexões SMTP incomuns. Manter o antivírus atualizado e fazer varreduras periódicas ajuda a identificar esse tipo de ameaça.
 
+Firewall: controlar o tráfego de saída é importante para evitar exfiltração de dados. Restringir conexões apenas para destinos confiáveis reduz riscos.
 
+Sandboxing: testar esse tipo de código em máquina virtual ou ambiente isolado evita acesso aos dados reais do sistema — foi o que fiz aqui, mantendo tudo em ambiente controlado.
 
+Conscientização do usuário: a maior defesa continua sendo o usuário. Saber reconhecer phishing, evitar programas piratas e usar autenticação em dois fatores reduz muito a chance de infecção por keyloggers.
 
-
-
-
-
-
-
-
-
+No fim, segurança não depende só de ferramenta, mas de combinação entre tecnologia, configuração correta e uso consciente. Este projeto tem caráter apenas educacional.
