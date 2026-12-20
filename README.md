@@ -30,4 +30,25 @@ Arquivos criptografados e o Leia Isso:
 <img width="920" height="166" alt="image" src="https://github.com/user-attachments/assets/195b2cca-20e9-4ec1-baed-ea42be52e9ad" />
 
 
+2 - Caso quem sofreu o ataque, pagar o valor em criptomoedas, realizamos a descriptografia rodando o descriptografar.py:
+
+<img width="932" height="137" alt="image" src="https://github.com/user-attachments/assets/56d32d21-842a-4e81-a4e6-b4ce0b6543ac" />
+
+Agora os arquivos foram descriptografados, através da key gerada pela primeira execução do ransoware.py:
+
+<img width="215" height="77" alt="image" src="https://github.com/user-attachments/assets/b97405a5-a57d-40a3-8f22-ef678f751c8d" />
+
+<img width="894" height="184" alt="image" src="https://github.com/user-attachments/assets/2f4ea24b-c738-4aeb-9648-cc243f50e8b0" />
+
+<img width="741" height="169" alt="image" src="https://github.com/user-attachments/assets/f2589f26-bc2a-4248-8f48-11a2285f7cfa" />
+
+
+
+
+Keylogger em Python
+
+
+
+
+
 
