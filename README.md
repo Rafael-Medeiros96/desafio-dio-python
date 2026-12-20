@@ -57,7 +57,7 @@ Neste desafio realizamos a criação de 2 executáveis em python chamados de key
 
 <img width="505" height="59" alt="image" src="https://github.com/user-attachments/assets/ea237e13-cb85-4406-afbb-0ceaf1272d6a" />
 
-<img width="466" height="87" alt="image" src="https://github.com/user-attachments/assets/1ddcd7a0-6c77-4e81-82c7-2613e7ec4eb4" />
+
 
 
 
